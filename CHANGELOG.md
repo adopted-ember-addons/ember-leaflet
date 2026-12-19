@@ -1,5 +1,16 @@
 # ember-leaflet changelog
 
+## Release (2026-12-19)
+
+* ember-leaflet 6.1.0 (minor)
+
+#### :rocket: Enhancement
+* `ember-leaflet`
+  * [#862](https://github.com/adopted-ember-addons/ember-leaflet/pull/862) Import service instead of deprecated inject from @ember/service ([@jelhan](https://github.com/jelhan))
+
+#### Committers: 1
+- Jeldrik Hanschke ([@jelhan](https://github.com/jelhan))
+
 ## Release (2026-08-08)
 
 * ember-leaflet 6.0.0 (major)
